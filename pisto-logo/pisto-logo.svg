@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Klávesáček s černýma ručičkama a nožičkama (na tmavé pozadí, úvodní stránka) -->
+  <g stroke="#111318" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M40,104 C22,98 18,80 26,68"/>
+    <path d="M160,104 C178,96 184,78 176,62"/>
+    <path d="M78,164 L74,186 L60,188"/>
+    <path d="M122,164 L126,186 L140,188"/>
+  </g>
+  <rect x="34" y="40" width="132" height="130" rx="28" fill="#B67F00"/>
+  <rect x="34" y="28" width="132" height="130" rx="28" fill="#FFB606"/>
+  <rect x="46" y="36" width="108" height="100" rx="20" fill="#FFC83A"/>
+  <ellipse cx="80" cy="80" rx="13" ry="16" fill="#fff"/>
+  <ellipse cx="120" cy="80" rx="13" ry="16" fill="#fff"/>
+  <circle cx="83" cy="84" r="7" fill="#1D2240"/>
+  <circle cx="123" cy="84" r="7" fill="#1D2240"/>
+  <circle cx="85" cy="81" r="2.5" fill="#fff"/>
+  <circle cx="125" cy="81" r="2.5" fill="#fff"/>
+  <path d="M84,108 Q100,124 116,108" fill="none" stroke="#1D2240" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="106" r="7" fill="#FF8A65" opacity=".6"/>
+  <circle cx="136" cy="106" r="7" fill="#FF8A65" opacity=".6"/>
+</svg>
